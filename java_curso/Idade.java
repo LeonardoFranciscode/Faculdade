@@ -1,4 +1,4 @@
-package java_curso;
+/*package java_curso;
 import java.util.Scanner;
 
 public class Idade {
@@ -18,7 +18,7 @@ public class Idade {
                 }
                 break;
             }
-            
+            /*
     }
 
     public static void cadastrarPessoa(int idade){
@@ -29,3 +29,4 @@ public class Idade {
         }
     }
 }
+*/
