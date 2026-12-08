@@ -1,4 +1,3 @@
-/*package java_curso;
 import java.util.Scanner;
 
 public class Idade {
